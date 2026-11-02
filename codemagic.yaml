@@ -1,0 +1,37 @@
+workflows:
+  android-debug:
+    name: Clash Arena Super Admin - Android Debug APK
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    working_directory: admin-mobile
+    environment:
+      node: 18.20.4
+      java: 17
+      groups:
+        - supabase_env
+    cache:
+      cache_paths:
+        - $CM_BUILD_DIR/admin-mobile/node_modules
+    scripts:
+      - name: Install dependencies
+        script: |
+          npm ci
+      - name: Build web assets
+        script: |
+          npm run build
+      - name: Sync Capacitor
+        script: |
+          npx cap sync android
+      - name: Build Android APK (Debug)
+        script: |
+          cd android
+          ./gradlew assembleDebug
+    artifacts:
+      - android/app/build/outputs/apk/debug/*.apk
+    publishing:
+      email:
+        recipients:
+          - your-email@example.com
+        notify:
+          success: true
+          failure: true
