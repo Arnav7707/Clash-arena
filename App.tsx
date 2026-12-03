@@ -1,5 +1,5 @@
 import { Routes, Route, Navigate } from "react-router-dom";
-import { AdminAuthProvider, useAdminAuth } from "./auth/AdminAuthContext";
+import { AdminAuthProvider, useAdminAuth } from "./AdminAuthContext";
 import LoginPage from "./auth/LoginPage";
 import DashboardLayout from "./components/DashboardLayout";
 import OverviewPage from "./pages/OverviewPage";
