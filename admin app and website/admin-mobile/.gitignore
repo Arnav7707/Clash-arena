@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Environment files (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Android / Capacitor generated build output
+android/app/build/
+android/.gradle/
+android/build/
+android/captures/
+android/local.properties
+
+# OS / editor
+.DS_Store
+*.log
+.vscode/
+.idea/
