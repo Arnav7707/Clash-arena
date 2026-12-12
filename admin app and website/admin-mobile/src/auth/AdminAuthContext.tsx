@@ -118,17 +118,8 @@ export function AdminAuthProvider({ children }: { children: ReactNode }) {
       const supabase = getSupabase();
       const { data, error } = await supabase.rpc("is_super_admin");
       if (error) {
-        const id = userId || user?.id;
-        if (!id) {
-          setIsSuperAdmin(false);
-          return;
-        }
-        const { data: profile } = await supabase
-          .from("profiles")
-          .select("role")
-          .eq("user_id", id)
-          .maybeSingle() as any;
-        setIsSuperAdmin(profile?.role === "super_admin");
+        // Do not fall back to client-side profile reads; authorization is server-side only.
+        setIsSuperAdmin(false);
       } else {
         setIsSuperAdmin(data === true);
       }
