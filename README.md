@@ -33,9 +33,9 @@ A completely separate mobile-first Super Admin application for CLASH ARENA, buil
 cp .env.example .env
 ```
 
-2. Edit `.env` with your Supabase credentials (use the existing project: unpkyekrhhxlxingozlf):
+2. Edit `.env` with your Supabase credentials (use the existing project: your-project):
 ```env
-VITE_SUPABASE_URL=https://unpkyekrhhxlxingozlf.supabase.co
+VITE_SUPABASE_URL=https://your-project.supabase.co
 VITE_SUPABASE_ANON_KEY=your-anon-key
 ```
 
@@ -84,6 +84,6 @@ In Android Studio:
 ## Notes
 
 - This is a completely separate app from the player interface
-- Uses the same Supabase project (unpkyekrhhxlxingozlf)
+- Uses the same Supabase project (your-project)
 - Preserves all existing player website functionality
 - The `super-admin-ai` Edge Function is already deployed and reused as-is

@@ -49,7 +49,7 @@ cannot collide with the player website.
 - **AI Assistant**: calls the already-deployed `super-admin-ai` Edge Function
   (`mistralai/mistral-7b-instruct:free` only, Emergency Stop, audit logging,
   `FREE_LIMIT_REACHED` handled). No paid model is ever used.
-- **Supabase project**: `unpkyekrhhxlxingozlf` (anon key only, never service-role).
+- **Supabase project**: `your-project` (anon key only, never service-role).
 
 ## Local development
 
@@ -80,7 +80,7 @@ custom deep-link intent filter described below.
 1. `codemagic.yaml` must sit at the **repository root**, next to `admin-mobile/`.
 2. In Codemagic, connect `Arnav7707/Clash-arena` and select the `android-debug` workflow.
 3. Create an environment variable group named **`supabase_env`** containing:
-   - `VITE_SUPABASE_URL` = `https://unpkyekrhhxlxingozlf.supabase.co`
+   - `VITE_SUPABASE_URL` = `https://your-project.supabase.co`
    - `VITE_SUPABASE_ANON_KEY` = your anon key (mark as secret)
 4. Start the build and download `app-debug.apk` from the Artifacts section.
 
