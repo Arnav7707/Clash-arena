@@ -112,3 +112,10 @@ No Supabase project changes, migrations or Edge Function redeploys are required.
 - Super Admin status is verified through the database, not by client-side routing alone.
 - RLS policies stay in force for every query.
 - `.env` is gitignored; only `.env.example` with placeholders is committed.
+
+## License and ownership
+
+This software is proprietary. All rights reserved.
+Copying, modifying, or distributing this code without written permission is not allowed.
+
+See SECURITY.md in the repository root for vulnerability reporting.

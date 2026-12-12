@@ -87,3 +87,13 @@ In Android Studio:
 - Uses the same Supabase project (your-project)
 - Preserves all existing player website functionality
 - The `super-admin-ai` Edge Function is already deployed and reused as-is
+
+## License and ownership
+
+This software is proprietary. All rights reserved.
+Copying, modifying, or distributing this code without written permission is not allowed.
+
+## Vulnerability reporting
+
+See [SECURITY.md](SECURITY.md) for how to report vulnerabilities.
+Do not commit secrets. Use `.env` locally and keep it gitignored.
